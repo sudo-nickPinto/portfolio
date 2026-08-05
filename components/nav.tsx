@@ -28,7 +28,7 @@ export function Nav() {
                   <Link
                     href={item.href}
                     aria-current={isActive ? "page" : undefined}
-                    className={isActive ? "font-medium text-accent" : "hover:text-accent"}
+                    className={isActive ? "font-medium text-brand" : "hover:text-brand"}
                   >
                     {item.label}
                   </Link>

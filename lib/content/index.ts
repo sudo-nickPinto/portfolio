@@ -4,3 +4,6 @@
  * enforced by the eslint rule in eslint.config.mjs.
  */
 export * from "./projects";
+export * from "./about";
+export * from "./resume";
+export * from "./other-work";

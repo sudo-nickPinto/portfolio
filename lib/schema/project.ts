@@ -14,6 +14,11 @@ export const projectFrontmatterSchema = z.object({
   repoUrl: z.string().url().optional(),
   demoUrl: z.string().url().optional(),
   featured: z.boolean().default(false),
+  /**
+   * "placeholder" gates Phase 6 (docs/product-brief.md §3 F3) — the write-up
+   * structure exists but real content is blocked on assets not yet ready.
+   */
+  status: z.enum(["complete", "placeholder"]).default("complete"),
 });
 
 export type ProjectFrontmatter = z.infer<typeof projectFrontmatterSchema>;

@@ -10,7 +10,7 @@ export default function NotFound() {
       <p className="text-foreground/70">
         The page you&apos;re looking for doesn&apos;t exist or has moved.
       </p>
-      <Link href="/" className="text-accent hover:underline">
+      <Link href="/" className="text-brand hover:underline">
         Back to home
       </Link>
     </div>

@@ -5,13 +5,13 @@ export function Footer() {
         <p>&copy; {new Date().getFullYear()} Nicholas Pinto</p>
         <ul className="flex flex-wrap gap-4">
           <li>
-            <a className="hover:text-accent" href="mailto:scout.pinto@gmail.com">
+            <a className="hover:text-brand" href="mailto:scout.pinto@gmail.com">
               Email
             </a>
           </li>
           <li>
             <a
-              className="hover:text-accent"
+              className="hover:text-brand"
               href="https://github.com/sudo-nickPinto"
               rel="me noreferrer"
               target="_blank"
@@ -21,8 +21,8 @@ export function Footer() {
           </li>
           <li>
             <a
-              className="hover:text-accent"
-              href="https://www.linkedin.com/in/nickpinto5788"
+              className="hover:text-brand"
+              href="https://www.linkedin.com/in/nicholas-pinto-153624277"
               rel="me noreferrer"
               target="_blank"
             >

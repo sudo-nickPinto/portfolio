@@ -8,6 +8,7 @@ describe("getAllProjects", () => {
     for (const project of projects) {
       expect(project.slug).toBeTruthy();
       expect(project.title).toBeTruthy();
+      expect(["complete", "placeholder"]).toContain(project.status);
     }
   });
 
